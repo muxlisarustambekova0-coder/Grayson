@@ -1,0 +1,68 @@
+@media (max-width: 1200px) {
+    .main__cards, .product__cards, .footer .container{
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 992px) {
+    .header__list {
+        display: flex;
+        gap: 30px;
+
+    }
+
+    .header__nav .container {
+        padding: 25px 15px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+        .main__cards, .product__cards, .footer .container{
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+        .header__nav .container {
+        padding: 25px 15px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+        .main__cards, .product__cards, .footer .container{
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+        .header__nav .container {
+        padding: 25px 15px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+    .main__text{
+        width: 486px;
+    }
+        .main__cards, .product__cards, .footer .container{
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

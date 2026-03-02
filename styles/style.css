@@ -1,0 +1,471 @@
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Prosto+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Prosto+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.header__nav .container {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.header__list {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    list-style: none;
+}
+
+.header__link {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    color: #000;
+    text-decoration: none;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.input {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #4B4848;
+    padding: 6px 12px;
+    border: 1px solid #41A28E;
+}
+
+.lupa {
+    background: #41A28E;
+    padding: 7px;
+    border: none;
+}
+
+.content {
+    background: url(../image/bg.png) center/cover;
+    height: 749px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__title {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: #fff;
+    background: #000000B2;
+    padding: 17px 60px;
+}
+
+.header__text {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 100%;
+    color: #fff;
+    margin: 30px 50px;
+}
+
+.header__button {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    vertical-align: middle;
+    color: #000;
+    padding: 22px 35px;
+    background: #fff;
+    border: none;
+}
+
+/* MAIN */
+
+.main .container {}
+
+.main__cards {
+    display: flex;
+    gap: 30px;
+    margin: 48px 0 52px;
+}
+
+.main__card {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.title {
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+
+    width: 100%;
+    background: #4B4848B2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+
+}
+
+.main__card-title {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: #fff;
+    padding: 3px 0;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.main__title {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: #000;
+}
+
+.main__text {
+    margin-bottom: 72px;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: #666666;
+    width: 496px;
+}
+
+.jacket {
+    background: url(../image/bg\ 2.png) no-repeat center/cover;
+    height: 404px;
+}
+
+.jacket .container {}
+
+.jacket__info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 138px 0 112px;
+}
+
+.jacket__text {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: #fff;
+}
+
+.jacket__title {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 100%;
+    vertical-align: middle;
+    color: #fff;
+    padding: 3px 0 22px;
+}
+
+.jacket__button {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    vertical-align: middle;
+    color: #000;
+    padding: 23px 42px;
+    background: #fff;
+    border: none;
+}
+
+
+/* MAIN PRODUCT */
+
+.product{
+margin: 50px 0;
+}
+.info{
+
+}
+.main__title{
+
+}
+.main__text{
+
+}
+.product__cards{
+display: flex;
+justify-content: center;
+gap: 30px;
+}
+.main__card{
+position: relative;
+overflow: hidden;
+z-index: 1;
+
+}
+.image{
+
+}
+.buy{
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+background: #000000B2;
+display: flex;
+justify-content: space-evenly;
+padding: 16px 0;
+}
+.hover{
+    
+font-family: "Playfair Display";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+vertical-align: middle;
+color: #fff;
+}
+
+.kkk{
+ position: absolute;
+ top: 0;
+ left: 0;
+font-family: "Roboto";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+color: #fff;
+background: #4B484B;
+padding: 10px 18px;
+width: 118px;
+}
+.lll{
+ position: absolute;
+ top: 0;
+ left: 0;
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+color: #fff;
+background: #4B484B;
+padding: 10px 18px;
+width: 65px;
+}
+.narxlar{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 43px;
+}
+.narxx{
+display: flex;
+flex-direction: column;
+gap: 6px;
+width: 340px;
+}
+.fason{
+font-family: "Playfair Display";
+font-weight: 400;
+font-size: 22px;
+line-height: 100%;
+vertical-align: middle;
+color: #000;
+}
+.custom{
+font-family: "Playfair Display";
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+vertical-align: middle;
+color: #000;
+}
+.customm{
+display: flex;
+gap: 12px;
+}
+.sss{
+    display: flex;
+  align-items: center;
+}
+.line {
+  width: 56px;
+  height: 1px;
+  color: #909090;
+  background-color: #909090;
+  margin: 0 0 0 -55px;
+}
+.skidka{
+font-family: "Playfair Display";
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+vertical-align: middle;
+color: #666666;
+}
+
+/* FOOTER */
+.footer{
+    background: #000;
+    padding: 36px 0;
+}
+.footer .container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+.footer__box{
+max-width: 255px;
+width: 100%;
+}
+.footer__title{
+font-family: "Playfair Display";
+font-weight: 400;
+font-size: 24px;
+line-height: 100%;
+vertical-align: middle;
+color: #fff;
+margin-bottom: 40px;
+}
+.footer__list{
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.footer__link{
+font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+vertical-align: middle;
+color: #fff;
+text-decoration: none;
+}
+.icons{
+display: flex;
+gap: 10px;
+}
+.imgs{
+display: flex;
+flex-direction: column;
+gap: 15px;
+
+}
+.manzil{
+    display: flex;
+    gap: 0;
+}
+.email{
+font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+vertical-align: middle;
+color: #909090;
+padding: 14px 0 14px 10px;
+}
+.join{
+font-family: "Roboto";
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+vertical-align: middle;
+color: #fff;
+background-color: #41A28E;
+padding: 15px 10px;
+border: none;
+}
+.footer__text{
+    font-family: "Roboto";
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+vertical-align: middle;
+color: #fff;
+margin: 20px 0;
+}
+.cards{
+display: flex;
+gap: 25px;
+}
+
+
+/* BOTTOM */
+
+.bottom{
+background: #121212;
+padding: 40px 0;
+}
+.bottom .container{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 3px;
+}
+.bottom__text{
+font-family: "Roboto";
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+vertical-align: middle;
+color: #666666;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

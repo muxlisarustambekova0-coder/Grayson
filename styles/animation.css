@@ -1,0 +1,23 @@
+.main__card:hover .title{
+transform: translateY(0);
+transition: 1s;
+
+}
+.title{
+    transform: translateY(120%);
+    
+}
+.main__card:hover .buy{
+transform: translateY(0);
+transition: 1s;
+
+}
+.buy{
+    transform: translateY(130%);
+}
+
+
+
+
+
+
